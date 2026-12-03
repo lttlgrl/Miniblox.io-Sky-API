@@ -1,0 +1,19 @@
+{
+ "name": "Mint Day",
+ "type": "panorama",
+ "image": "sky.webp",
+ "preview": "preview.webp",
+ "source": "Procedural (UV2)",
+ "license": "UV2",
+ "options": {
+  "fogColor": [
+   0.839,
+   1,
+   0.949
+  ],
+  "dayNight": false,
+  "hideStars": true,
+  "hideMoon": true,
+  "hideSun": true
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Dusk",
+ "type": "panorama",
+ "image": "sky.webp",
+ "preview": "preview.webp",
+ "source": "Procedural (UV2)",
+ "license": "UV2",
+ "options": {
+  "fogColor": [
+   0.482,
+   0.294,
+   0.541
+  ],
+  "dayNight": false,
+  "hideStars": true,
+  "hideMoon": true,
+  "hideSun": true
+ }
+}

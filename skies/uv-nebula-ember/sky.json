@@ -1,0 +1,19 @@
+{
+ "name": "Nebula Ember",
+ "type": "panorama",
+ "image": "sky.webp",
+ "preview": "preview.webp",
+ "source": "Procedural (UV2)",
+ "license": "UV2",
+ "options": {
+  "fogColor": [
+   0.18,
+   0.078,
+   0.031
+  ],
+  "dayNight": false,
+  "hideStars": true,
+  "hideMoon": true,
+  "hideSun": true
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Twilight",
+ "type": "panorama",
+ "image": "sky.webp",
+ "preview": "preview.webp",
+ "source": "Procedural (UV2)",
+ "license": "UV2",
+ "options": {
+  "fogColor": [
+   0.824,
+   0.416,
+   0.608
+  ],
+  "dayNight": false,
+  "hideStars": true,
+  "hideMoon": true,
+  "hideSun": true
+ }
+}

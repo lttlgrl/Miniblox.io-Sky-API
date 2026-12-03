@@ -1,0 +1,19 @@
+{
+ "name": "Dawn",
+ "type": "panorama",
+ "image": "sky.webp",
+ "preview": "preview.webp",
+ "source": "Procedural (UV2)",
+ "license": "UV2",
+ "options": {
+  "fogColor": [
+   1,
+   0.69,
+   0.541
+  ],
+  "dayNight": false,
+  "hideStars": true,
+  "hideMoon": true,
+  "hideSun": true
+ }
+}
