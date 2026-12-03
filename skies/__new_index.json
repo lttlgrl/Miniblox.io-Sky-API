@@ -1,0 +1,227 @@
+[
+ {
+  "id": "uv-midnight-blue",
+  "name": "Midnight Blue",
+  "preview": "uv-midnight-blue/preview.webp"
+ },
+ {
+  "id": "uv-deep-violet",
+  "name": "Deep Violet",
+  "preview": "uv-deep-violet/preview.webp"
+ },
+ {
+  "id": "uv-blood-moon",
+  "name": "Blood Night",
+  "preview": "uv-blood-moon/preview.webp"
+ },
+ {
+  "id": "uv-emerald-night",
+  "name": "Emerald Night",
+  "preview": "uv-emerald-night/preview.webp"
+ },
+ {
+  "id": "uv-rose-night",
+  "name": "Rose Night",
+  "preview": "uv-rose-night/preview.webp"
+ },
+ {
+  "id": "uv-teal-night",
+  "name": "Teal Night",
+  "preview": "uv-teal-night/preview.webp"
+ },
+ {
+  "id": "uv-indigo",
+  "name": "Indigo",
+  "preview": "uv-indigo/preview.webp"
+ },
+ {
+  "id": "uv-amber-night",
+  "name": "Amber Night",
+  "preview": "uv-amber-night/preview.webp"
+ },
+ {
+  "id": "uv-crimson",
+  "name": "Crimson",
+  "preview": "uv-crimson/preview.webp"
+ },
+ {
+  "id": "uv-cyan-night",
+  "name": "Cyan Night",
+  "preview": "uv-cyan-night/preview.webp"
+ },
+ {
+  "id": "uv-slate",
+  "name": "Slate Night",
+  "preview": "uv-slate/preview.webp"
+ },
+ {
+  "id": "uv-plum",
+  "name": "Plum",
+  "preview": "uv-plum/preview.webp"
+ },
+ {
+  "id": "uv-aurora-green",
+  "name": "Aurora Green",
+  "preview": "uv-aurora-green/preview.webp"
+ },
+ {
+  "id": "uv-aurora-pink",
+  "name": "Aurora Pink",
+  "preview": "uv-aurora-pink/preview.webp"
+ },
+ {
+  "id": "uv-aurora-teal",
+  "name": "Aurora Teal",
+  "preview": "uv-aurora-teal/preview.webp"
+ },
+ {
+  "id": "uv-aurora-violet",
+  "name": "Aurora Violet",
+  "preview": "uv-aurora-violet/preview.webp"
+ },
+ {
+  "id": "uv-aurora-fire",
+  "name": "Aurora Fire",
+  "preview": "uv-aurora-fire/preview.webp"
+ },
+ {
+  "id": "uv-nebula-purple",
+  "name": "Nebula Purple",
+  "preview": "uv-nebula-purple/preview.webp"
+ },
+ {
+  "id": "uv-nebula-blue",
+  "name": "Nebula Blue",
+  "preview": "uv-nebula-blue/preview.webp"
+ },
+ {
+  "id": "uv-nebula-pink",
+  "name": "Nebula Pink",
+  "preview": "uv-nebula-pink/preview.webp"
+ },
+ {
+  "id": "uv-nebula-ember",
+  "name": "Nebula Ember",
+  "preview": "uv-nebula-ember/preview.webp"
+ },
+ {
+  "id": "uv-nebula-emerald",
+  "name": "Nebula Emerald",
+  "preview": "uv-nebula-emerald/preview.webp"
+ },
+ {
+  "id": "uv-sunset",
+  "name": "Sunset",
+  "preview": "uv-sunset/preview.webp"
+ },
+ {
+  "id": "uv-dusk",
+  "name": "Dusk",
+  "preview": "uv-dusk/preview.webp"
+ },
+ {
+  "id": "uv-dawn",
+  "name": "Dawn",
+  "preview": "uv-dawn/preview.webp"
+ },
+ {
+  "id": "uv-twilight",
+  "name": "Twilight",
+  "preview": "uv-twilight/preview.webp"
+ },
+ {
+  "id": "uv-cotton-candy",
+  "name": "Cotton Candy",
+  "preview": "uv-cotton-candy/preview.webp"
+ },
+ {
+  "id": "uv-synthwave",
+  "name": "Synthwave",
+  "preview": "uv-synthwave/preview.webp"
+ },
+ {
+  "id": "uv-peach",
+  "name": "Peach Dusk",
+  "preview": "uv-peach/preview.webp"
+ },
+ {
+  "id": "uv-clear-day",
+  "name": "Clear Day",
+  "preview": "uv-clear-day/preview.webp"
+ },
+ {
+  "id": "uv-mint-day",
+  "name": "Mint Day",
+  "preview": "uv-mint-day/preview.webp"
+ },
+ {
+  "id": "uv-lilac-day",
+  "name": "Lilac Sky",
+  "preview": "uv-lilac-day/preview.webp"
+ },
+ {
+  "id": "uv-peachy-day",
+  "name": "Peachy Day",
+  "preview": "uv-peachy-day/preview.webp"
+ },
+ {
+  "id": "uv-christmas",
+  "name": "Christmas",
+  "preview": "uv-christmas/preview.webp"
+ },
+ {
+  "id": "uv-halloween",
+  "name": "Halloween",
+  "preview": "uv-halloween/preview.webp"
+ },
+ {
+  "id": "uv-valentines",
+  "name": "Valentines",
+  "preview": "uv-valentines/preview.webp"
+ },
+ {
+  "id": "uv-newyear",
+  "name": "New Year",
+  "preview": "uv-newyear/preview.webp"
+ },
+ {
+  "id": "uv-stpatrick",
+  "name": "St. Patrick's",
+  "preview": "uv-stpatrick/preview.webp"
+ },
+ {
+  "id": "uv-autumn",
+  "name": "Autumn",
+  "preview": "uv-autumn/preview.webp"
+ },
+ {
+  "id": "uv-winter",
+  "name": "Winter",
+  "preview": "uv-winter/preview.webp"
+ },
+ {
+  "id": "uv-easter",
+  "name": "Easter",
+  "preview": "uv-easter/preview.webp"
+ },
+ {
+  "id": "uv-spring",
+  "name": "Spring",
+  "preview": "uv-spring/preview.webp"
+ },
+ {
+  "id": "uv-summer",
+  "name": "Summer",
+  "preview": "uv-summer/preview.webp"
+ },
+ {
+  "id": "uv-harvest",
+  "name": "Harvest Moon",
+  "preview": "uv-harvest/preview.webp"
+ },
+ {
+  "id": "uv-frost",
+  "name": "Frostfall",
+  "preview": "uv-frost/preview.webp"
+ }
+]

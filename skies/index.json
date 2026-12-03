@@ -243,5 +243,65 @@
   "id": "uv-peachy-day",
   "name": "Peachy Day",
   "preview": "uv-peachy-day/preview.webp"
+ },
+ {
+  "id": "uv-christmas",
+  "name": "Christmas",
+  "preview": "uv-christmas/preview.webp"
+ },
+ {
+  "id": "uv-halloween",
+  "name": "Halloween",
+  "preview": "uv-halloween/preview.webp"
+ },
+ {
+  "id": "uv-valentines",
+  "name": "Valentines",
+  "preview": "uv-valentines/preview.webp"
+ },
+ {
+  "id": "uv-newyear",
+  "name": "New Year",
+  "preview": "uv-newyear/preview.webp"
+ },
+ {
+  "id": "uv-stpatrick",
+  "name": "St. Patrick's",
+  "preview": "uv-stpatrick/preview.webp"
+ },
+ {
+  "id": "uv-autumn",
+  "name": "Autumn",
+  "preview": "uv-autumn/preview.webp"
+ },
+ {
+  "id": "uv-winter",
+  "name": "Winter",
+  "preview": "uv-winter/preview.webp"
+ },
+ {
+  "id": "uv-easter",
+  "name": "Easter",
+  "preview": "uv-easter/preview.webp"
+ },
+ {
+  "id": "uv-spring",
+  "name": "Spring",
+  "preview": "uv-spring/preview.webp"
+ },
+ {
+  "id": "uv-summer",
+  "name": "Summer",
+  "preview": "uv-summer/preview.webp"
+ },
+ {
+  "id": "uv-harvest",
+  "name": "Harvest Moon",
+  "preview": "uv-harvest/preview.webp"
+ },
+ {
+  "id": "uv-frost",
+  "name": "Frostfall",
+  "preview": "uv-frost/preview.webp"
  }
 ]

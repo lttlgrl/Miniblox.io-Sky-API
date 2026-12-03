@@ -1,0 +1,20 @@
+{
+ "name": "Winter",
+ "type": "panorama",
+ "image": "sky.webp",
+ "preview": "preview.webp",
+ "source": "Procedural (UV2)",
+ "license": "UV2",
+ "options": {
+  "fogColor": [
+   0.165,
+   0.337,
+   0.518
+  ],
+  "dayNight": false,
+  "hideStars": true,
+  "hideMoon": true,
+  "hideSun": true,
+  "rotationSpeed": 0.25
+ }
+}
